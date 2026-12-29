@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://student-portal-web-application-backend1-57q55a919.vercel.app/api",
+  baseURL: "https://student-portal-web-application-back-gamma.vercel.app/api",
   headers: {
     "Content-Type": "application/json",
   },
